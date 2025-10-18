@@ -1,0 +1,4 @@
+﻿  sort.cpp
+F:\code\cppcode\cpp_code\sort\sort\sort.cpp(8,11): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+F:\code\cppcode\cpp_code\sort\sort\sort.cpp(22,11): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  sort.vcxproj -> F:\code\cppcode\cpp_code\sort\x64\Debug\sort.exe
